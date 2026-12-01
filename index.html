@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>TechAid Technology — Simplifying Your Digital World</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+  <style>
+    :root { --navy:#0B2D57; --blue:#1554A5; --cyan:#00D2FF; --light:#F8FAFC; --text:#0F172A; --muted:#64748B; }
+    * { box-sizing:border-box; margin:0; padding:0; }
+    body { font-family:'Inter',system-ui,sans-serif; color:var(--text); background:#fff; line-height:1.6; }
+    header { background:var(--navy); color:#fff; padding:16px 6%; display:flex; justify-content:space-between; align-items:center; position:sticky; top:0; z-index:100; }
+    .logo { font-size:20px; font-weight:800; color:#fff; text-decoration:none; }
+    .logo span { color:var(--cyan); }
+    nav a { color:rgba(255,255,255,0.85); text-decoration:none; margin-left:24px; font-size:14px; font-weight:600; }
+    nav a:hover { color:var(--cyan); }
+    .hero { background:linear-gradient(135deg, var(--navy) 0%, var(--blue) 100%); color:#fff; padding:90px 6%; text-align:center; }
+    .hero h1 { font-size:42px; font-weight:800; margin-bottom:16px; }
+    .hero p { font-size:18px; color:rgba(255,255,255,0.88); max-width:680px; margin:0 auto 28px; }
+    .btn-cta { display:inline-block; background:var(--cyan); color:var(--navy); padding:13px 28px; border-radius:30px; font-weight:800; text-decoration:none; font-size:15px; }
+    .section { padding:70px 6%; }
+    .section-title { text-align:center; font-size:30px; font-weight:800; color:var(--navy); margin-bottom:10px; }
+    .section-sub { text-align:center; color:var(--muted); margin-bottom:44px; }
+    .grid { display:grid; grid-template-columns:repeat(auto-fit, minmax(280px, 1fr)); gap:24px; }
+    .card { background:var(--light); border:1px solid #E2E8F0; border-radius:14px; padding:26px; transition:0.2s; }
+    .card:hover { transform:translateY(-4px); box-shadow:0 12px 24px rgba(11,45,87,0.08); }
+    .card i { font-size:28px; color:var(--blue); margin-bottom:14px; }
+    .card h3 { font-size:18px; color:var(--navy); margin-bottom:8px; }
+    .card p { font-size:14px; color:var(--muted); }
+    footer { background:var(--navy); color:rgba(255,255,255,0.8); padding:40px 6%; text-align:center; font-size:14px; }
+  </style>
+</head>
+<body>
+  <header>
+    <a href="index.html" class="logo">TechAid <span>Technology</span></a>
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="services.html">Services</a>
+      <a href="career.html">Career</a>
+      <a href="contact.html">Contact</a>
+      <a href="admin/login.php">Admin</a>
+    </nav>
+  </header>
+
+  <section class="hero">
+    <h1>Simplifying Your Digital World.</h1>
+    <p>We Handle the Tech, You Grow the Business. Enterprise IT Support, Networking, Server Management, ERP Software & CCTV Solutions in Dhaka, Bangladesh.</p>
+    <a href="contact.html" class="btn-cta">Get Service</a>
+  </section>
+
+  <section class="section">
+    <h2 class="section-title">Our Core IT Services</h2>
+    <p class="section-sub">Tailored IT infrastructure and support for startups, SMEs, and corporate offices.</p>
+    <div class="grid">
+      <div class="card"><i class="fa-solid fa-headset"></i><h3>IT Support & AMC</h3><p>Monthly & Annual Maintenance Contracts, remote and on-site technical support for offices.</p></div>
+      <div class="card"><i class="fa-solid fa-network-wired"></i><h3>Networking & Infrastructure</h3><p>LAN/WAN setup, Mikrotik/Cisco routers, corporate Wi-Fi, VLAN & firewall security.</p></div>
+      <div class="card"><i class="fa-solid fa-server"></i><h3>Server & Virtualization</h3><p>Windows & Linux servers, Active Directory, Proxmox & VMware virtualization.</p></div>
+      <div class="card"><i class="fa-solid fa-code"></i><h3>Software & ERP Development</h3><p>Custom business software, Inventory, Accounting, HRM, and Billing systems.</p></div>
+      <div class="card"><i class="fa-solid fa-video"></i><h3>CCTV & Access Control</h3><p>IP surveillance cameras, biometric attendance, and office access control.</p></div>
+      <div class="card"><i class="fa-solid fa-cloud-arrow-up"></i><h3>Backup & Disaster Recovery</h3><p>Automated data backup, server protection, and business continuity planning.</p></div>
+    </div>
+  </section>
+
+  <footer>
+    <p><strong>TechAid Technology</strong> — Nikunja 2, Khilkhet, Dhaka, Bangladesh | Hotline: 01620-903488 | Email: contact24.techaid@gmail.com</p>
+    <p style="margin-top:8px;font-size:12px;">&copy; 2026 TechAid Technology. All rights reserved.</p>
+  </footer>
+
+  <script src="chatbot/widget.js?v=3.0"></script>
+</body>
+</html>
